@@ -14,8 +14,8 @@ top-level folder so discovery and install paths stay predictable.
 
 ## Invocation
 
-User-invoked skills run only when the caller names them: [animize](animize/SKILL.md),
-[ocd](ocd/SKILL.md), [polish](polish/SKILL.md), and
+User-invoked skills run only when the caller names them:
+[animize](animize/SKILL.md), [ocd](ocd/SKILL.md), [polish](polish/SKILL.md), and
 [thorough-pr-review](thorough-pr-review/SKILL.md).
 
 ## Project Commands
@@ -34,13 +34,13 @@ link, spelling, and secret checks.
 
 ## Pre-Commit Quality
 
-- **polish** - Exhaustive pre-commit code and documentation finishing pass.
-  Defaults to current branch changes and pursues idiomatic elegance while
-  preserving intended contracts, applying proportionate verification, and
-  removing unwarranted ceremony and sediment: compatibility residue, version
-  theater, provenance narration, and dead weight. Branch passes also trace the
-  change's ripple across the repository for stale references and orphaned
-  definitions, and pre-release projects keep no compatibility at all.
+- **polish** - Exhaustive pre-commit finishing pass that simplifies code and
+  documentation. Defaults to current branch changes and preserves intended
+  contracts. Independent lenses, one aiming to delete 40-50 percent, propose
+  cuts that a skeptic admits only when lossless. It removes sediment:
+  compatibility residue, version theater, provenance narration, and dead weight;
+  branch passes trace the change's ripple for stale references, and pre-release
+  projects keep no compatibility at all.
 
   ```ruby
   npx skills@latest add KrishRVH/skills/polish
